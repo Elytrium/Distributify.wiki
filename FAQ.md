@@ -1,1 +1,0 @@
-Here is some common questions and answers about Distributify
