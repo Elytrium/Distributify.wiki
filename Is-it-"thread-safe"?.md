@@ -12,7 +12,7 @@ Yes. There is no java synchronization code to make sure it's safe though. API al
 
 > Make sure that your structure was created before you call its methods. 
 
-By the design of the API it should be rather difficult to replicate such behaviour.
+By the design of the API it should be rather difficult to achive state where Factory is not initialized but structures are.
 
 ## Can we operate on structures that use same key concurrently and safely?
 
